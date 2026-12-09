@@ -1,0 +1,5 @@
+mido>=1.3
+numpy>=1.26
+scipy>=1.11
+pytest>=8.0
+# Later phases: PySide6, sounddevice, soundfile, bpy (Blender's bundled Python)
